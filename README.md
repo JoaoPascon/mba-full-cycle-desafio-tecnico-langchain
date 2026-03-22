@@ -17,11 +17,7 @@ Antes de começar, você precisa ter instalado:
 
 ## 📦 Como Executar
 
-### Passo 1: Clonar o repositório e navegar até o diretório
-
-```bash
-cd desafio-tecnico
-```
+### Passo 1: Clonar o repositório
 
 ### Passo 2: Configurar arquivo `.env`
 
@@ -96,7 +92,6 @@ O sistema vai:
 
 ```bash
 # 1. Clone/navegue até o projeto
-cd desafio-tecnico
 
 # 2. Crie .env com suas credenciais
 
